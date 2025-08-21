@@ -1,0 +1,51 @@
+{
+  "feature_columns": [
+    "make",
+    "model",
+    "os",
+    "network_type",
+    "oem",
+    "os_version",
+    "total_ram",
+    "total_rom",
+    "height_in_px",
+    "width_in_px",
+    "density_dpi",
+    "aspect_ratio",
+    "screen_area",
+    "ram_gb",
+    "rom_gb",
+    "months_since_patch"
+  ],
+  "categorical_features": [
+    "make",
+    "model",
+    "os",
+    "network_type",
+    "oem"
+  ],
+  "numeric_features": [
+    "os_version",
+    "total_ram",
+    "total_rom",
+    "height_in_px",
+    "width_in_px",
+    "density_dpi",
+    "aspect_ratio",
+    "screen_area",
+    "ram_gb",
+    "rom_gb",
+    "months_since_patch"
+  ],
+  "derived_features": [
+    "aspect_ratio",
+    "screen_area",
+    "ram_gb",
+    "rom_gb",
+    "months_since_patch"
+  ],
+  "excluded_features": [
+    "fingerprint"
+  ],
+  "target": "tier"
+}

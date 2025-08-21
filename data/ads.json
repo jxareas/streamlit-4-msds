@@ -1,0 +1,434 @@
+[
+  {
+    "notificationTitle": "Check Your Balance",
+    "notificationText": "Your account balance has been updated."
+  },
+  {
+    "notificationTitle": "New Car Listing",
+    "notificationText": "A 2023 SUV just hit the market!"
+  },
+  {
+    "notificationTitle": "Oferta Especial",
+    "notificationText": "Aproveche los descuentos en su próxima factura de TIM."
+  },
+  {
+    "notificationTitle": "Fatura Disponível",
+    "notificationText": "Sua fatura da Claro já está disponível."
+  },
+  {
+    "notificationTitle": "Loan Approved",
+    "notificationText": "Congratulations! Your personal loan has been approved."
+  },
+  {
+    "notificationTitle": "Coche Nuevo en Venta",
+    "notificationText": "No se pierda nuestro último modelo de sedán."
+  },
+  {
+    "notificationTitle": "Promoção de Internet",
+    "notificationText": "Aumente sua velocidade de internet com nossa nova oferta!"
+  },
+  {
+    "notificationTitle": "Credit Card Alert",
+    "notificationText": "Your card was used for a purchase of $150."
+  },
+  {
+    "notificationTitle": "Nuevo Plan de Telefonía",
+    "notificationText": "America Móvil lanza un plan con más datos y minutos."
+  },
+  {
+    "notificationTitle": "Car Maintenance Reminder",
+    "notificationText": "Time to schedule your vehicle's routine maintenance."
+  },
+  {
+    "notificationTitle": "Depósito Recebido",
+    "notificationText": "Um depósito de R$500 foi creditado em sua conta."
+  },
+  {
+    "notificationTitle": "Factura Pagada",
+    "notificationText": "Su factura de este mes ha sido pagada exitosamente."
+  },
+  {
+    "notificationTitle": "Auto en Oferta",
+    "notificationText": "Descuento especial en nuestro modelo hatchback."
+  },
+  {
+    "notificationTitle": "Check Your Rewards",
+    "notificationText": "You have 200 reward points waiting!"
+  },
+  {
+    "notificationTitle": "Nueva Transacción",
+    "notificationText": "Se realizó una transacción de $75 en su tarjeta."
+  },
+  {
+    "notificationTitle": "Upgrade Your Data Plan",
+    "notificationText": "Get 50% more data this month with Claro."
+  },
+  {
+    "notificationTitle": "Próximo Pago",
+    "notificationText": "Seu próximo pagamento está agendado para sexta-feira."
+  },
+  {
+    "notificationTitle": "Vehicle Sold",
+    "notificationText": "Congratulations! Your car has been sold."
+  },
+  {
+    "notificationTitle": "Oferta de Teléfono",
+    "notificationText": "TIM Brasil tiene un nuevo smartphone con descuento."
+  },
+  {
+    "notificationTitle": "New ATM Nearby",
+    "notificationText": "Find your nearest bank ATM with our app."
+  },
+  {
+    "notificationTitle": "Your Statement Is Ready",
+    "notificationText": "View your latest bank statement now in the app.",
+    "language": "en"
+  },
+  {
+    "notificationTitle": "Último Aviso: Pagamento",
+    "notificationText": "Sua fatura de celular vence em 3 dias. Pague agora para evitar interrupções no serviço.",
+    "language": "pt"
+  },
+  {
+    "notificationTitle": "Oferta Especial Para Ti",
+    "notificationText": "¡Descuentos exclusivos en autos seleccionados! Descubre tu próximo coche hoy mismo.",
+    "language": "es"
+  },
+  {
+    "notificationTitle": "New Car Alert",
+    "notificationText": "We've found new listings that match your search criteria. Check them out!",
+    "language": "en"
+  },
+  {
+    "notificationTitle": "Dados Ilimitados por um Dia",
+    "notificationText": "Ative sua oferta de dados ilimitados e navegue sem preocupações por 24 horas.",
+    "language": "pt"
+  },
+  {
+    "notificationTitle": "Noticias Importantes",
+    "notificationText": "Hemos actualizado nuestros términos y condiciones. Entra en la app para más detalles.",
+    "language": "es"
+  },
+  {
+    "notificationTitle": "Seu Investimento Cresceu",
+    "notificationText": "O valor do seu portfólio de investimentos aumentou. Verifique o desempenho na sua conta.",
+    "language": "pt"
+  },
+  {
+    "notificationTitle": "Free Data Day",
+    "notificationText": "Activate your free data pass and enjoy unlimited Browse for 24 hours.",
+    "language": "en"
+  },
+  {
+    "notificationTitle": "Nuevos Modelos de Auto",
+    "notificationText": "Descubre las últimas llegadas a nuestro inventario de autos. ¡Encuentra el tuyo!",
+    "language": "es"
+  },
+  {
+    "notificationTitle": "Atenção: Atividade Suspeita",
+    "notificationText": "Detectamos uma atividade incomum em sua conta bancária. Clique para verificar agora.",
+    "language": "pt"
+  },
+  {
+    "notificationTitle": "Your Bill Is Due",
+    "notificationText": "Your payment is due in 2 days. Pay now to avoid any service interruptions.",
+    "language": "en"
+  },
+  {
+    "notificationTitle": "Recomendaciones Para Ti",
+    "notificationText": "¡Conoce los autos más populares del mes! Podrías encontrar el perfecto para ti.",
+    "language": "es"
+  },
+  {
+    "notificationTitle": "Upgrade Your Plan",
+    "notificationText": "Get more data and faster speeds with our new premium plan. Upgrade today!",
+    "language": "en"
+  },
+  {
+    "notificationTitle": "Plano de Internet Mejorado",
+    "notificationText": "¡Más velocidad por el mismo precio! Descubre los beneficios de tu nuevo plan de internet.",
+    "language": "es"
+  },
+  {
+    "notificationTitle": "Você Tem Uma Mensagem",
+    "notificationText": "Confira a nova oferta que preparamos especialmente para você na sua caixa de entrada.",
+    "language": "pt"
+  },
+  {
+    "notificationTitle": "Get Your Loan Approved",
+    "notificationText": "You're pre-approved for a car loan! Check your eligibility and apply in minutes.",
+    "language": "en"
+  },
+  {
+    "notificationTitle": "Última Oportunidad",
+    "notificationText": "Vende tu auto de forma rápida y segura. Publica tu anuncio gratis ahora.",
+    "language": "es"
+  },
+  {
+    "notificationTitle": "Resgate Seu Bônus",
+    "notificationText": "Você tem um bônus de recarga esperando por você. Resgate-o em sua conta.",
+    "language": "pt"
+  },
+  {
+    "notificationTitle": "Security Alert",
+    "notificationText": "A new device has signed into your account. If this wasn't you, secure your account now.",
+    "language": "en"
+  },
+  {
+    "notificationTitle": "Renueve Su Contrato",
+    "notificationText": "Su contrato de servicio está a punto de vencer. Renueve para seguir disfrutando de todos los beneficios.",
+    "language": "es"
+  },
+  {
+    "notificationTitle": "Security Alert: Unusual Login",
+    "notificationText": "We detected a suspicious login attempt to your account. Tap to verify it's you or secure your account NOW."
+  },
+  {
+    "notificationTitle": "Exclusive: 3% Cashback on Groceries!",
+    "notificationText": "Activate your limited-time offer and earn 3% cashback on all grocery purchases this month! Don't miss out."
+  },
+  {
+    "notificationTitle": "Your Monthly Statement is Ready!",
+    "notificationText": "View your latest bank statement now in the app. Stay on top of your finances effortlessly."
+  },
+  {
+    "notificationTitle": "New Feature: Smart Budgeting Tools",
+    "notificationText": "Take control of your money like never before! Our new budgeting tools help you track spending and save more."
+  },
+  {
+    "notificationTitle": "Bill Due Today: Electric Company",
+    "notificationText": "Your electric bill of $125 is due today. Pay instantly in the app to avoid late fees!"
+  },
+  {
+    "notificationTitle": "Unlock Your Pre-Approved Loan!",
+    "notificationText": "You're pre-approved for a low-interest personal loan up to $10,000. Check your offer in seconds!"
+  },
+  {
+    "notificationTitle": "Financial Tip: Boost Your Savings!",
+    "notificationText": "Discover simple strategies to grow your savings faster. Read our quick guide in the app."
+  },
+  {
+    "notificationTitle": "Alerta de Seguridad: Inicio de Sesión Inusual",
+    "notificationText": "Detectamos un intento de inicio de sesión sospechoso en tu cuenta. Toca para verificar o asegurar tu cuenta AHORA."
+  },
+  {
+    "notificationTitle": "Exclusivo: ¡3% Cash Back en Comestibles!",
+    "notificationText": "Activa tu oferta por tiempo limitado y gana 3% de cash back en todas tus compras de supermercado este mes. ¡No te lo pierdas!"
+  },
+  {
+    "notificationTitle": "¡Tu Estado de Cuenta Mensual Está Listo!",
+    "notificationText": "Consulta tu último estado de cuenta bancario en la app. Mantén tus finanzas al día sin esfuerzo."
+  },
+  {
+    "notificationTitle": "Nueva Función: Herramientas de Presupuesto Inteligente",
+    "notificationText": "¡Toma el control de tu dinero como nunca antes! Nuestras nuevas herramientas de presupuesto te ayudan a rastrear gastos y ahorrar más."
+  },
+  {
+    "notificationTitle": "Factura Vence Hoy: Compañía Eléctrica",
+    "notificationText": "Tu factura de electricidad de $125 vence hoy. ¡Paga al instante en la app para evitar cargos por mora!"
+  },
+  {
+    "notificationTitle": "¡Desbloquea Tu Préstamo Pre-Aprobado!",
+    "notificationText": "Estás pre-aprobado para un préstamo personal con baja tasa de interés de hasta $10,000. ¡Revisa tu oferta en segundos!"
+  },
+  {
+    "notificationTitle": "Consejo Financiero: ¡Incrementa Tus Ahorros!",
+    "notificationText": "Descubre estrategias sencillas para hacer crecer tus ahorros más rápido. Lee nuestra guía rápida en la app."
+  },
+  {
+    "notificationTitle": "Alerta de Segurança: Login Incomum",
+    "notificationText": "Detectamos uma tentativa de login suspeita em sua conta. Toque para verificar ou proteger sua conta AGORA."
+  },
+  {
+    "notificationTitle": "Exclusivo: 3% de Cashback em Supermercado!",
+    "notificationText": "Ative sua oferta por tempo limitado e ganhe 3% de cashback em todas as compras de supermercado este mês! Não perca."
+  },
+  {
+    "notificationTitle": "Seu Extrato Mensal Está Pronto!",
+    "notificationText": "Acesse seu extrato bancário mais recente agora no app. Mantenha suas finanças em dia sem esforço."
+  },
+  {
+    "notificationTitle": "Nova Função: Ferramentas de Orçamento Inteligente",
+    "notificationText": "Assuma o controle do seu dinheiro como nunca antes! Nossas novas ferramentas de orçamento ajudam você a rastrear gastos e economizar mais."
+  },
+  {
+    "notificationTitle": "Conta a Vencer Hoje: Companhia de Energia",
+    "notificationText": "Sua conta de energia de R$125 vence hoje. Pague instantaneamente no app para evitar multas!"
+  },
+  {
+    "notificationTitle": "Desbloqueie Seu Empréstimo Pré-Aprovado!",
+    "notificationText": "Você está pré-aprovado para um empréstimo pessoal com juros baixos de até R$10.000. Verifique sua oferta em segundos!"
+  },
+  {
+    "notificationTitle": "Dica Financeira: Aumente Suas Economias!",
+    "notificationText": "Descubra estratégias simples para fazer suas economias crescerem mais rápido. Leia nosso guia rápido no app."
+  },
+  {
+    "notificationTitle": "Price Drop Alert: 2023 Honda Civic",
+    "notificationText": "The 2023 Honda Civic you favorited just dropped by $1,500! Limited stock, act fast!"
+  },
+  {
+    "notificationTitle": "New Arrival: All-Electric SUVs!",
+    "notificationText": "Experience the future of driving! Our latest range of electric SUVs has just arrived. Book a test drive today."
+  },
+  {
+    "notificationTitle": "Last Chance: Summer Savings Event!",
+    "notificationText": "Our biggest sale of the year ends this weekend! Up to $5,000 off select models. Don't miss out."
+  },
+  {
+    "notificationTitle": "Pre-Owned Perfection: Certified BMW X5",
+    "notificationText": "Just in! A meticulously inspected, certified pre-owned BMW X5. Premium features, unbeatable price."
+  },
+  {
+    "notificationTitle": "Your Service is Due Soon: Oil Change",
+    "notificationText": "It's time for your oil change! Schedule your appointment conveniently online or via our app."
+  },
+  {
+    "notificationTitle": "Exclusive Financing: 0% APR Available!",
+    "notificationText": "Drive home your dream car with an incredible 0% APR for qualified buyers. Limited offer!"
+  },
+  {
+    "notificationTitle": "Test Drive Your Dream Car Today!",
+    "notificationText": "The [Make/Model] you've been eyeing is waiting. Schedule your no-obligation test drive now!"
+  },
+  {
+    "notificationTitle": "Alerta de Precio: Honda Civic 2023",
+    "notificationText": "¡El Honda Civic 2023 que te gustó acaba de bajar $1,500! Inventario limitado, ¡actúa rápido!"
+  },
+  {
+    "notificationTitle": "¡Nueva Llegada: SUVs Eléctricas!",
+    "notificationText": "¡Experimenta el futuro de la conducción! Nuestra última gama de SUVs eléctricas acaba de llegar. ¡Agenda una prueba de manejo hoy!"
+  },
+  {
+    "notificationTitle": "Última Oportunidad: ¡Venta de Verano!",
+    "notificationText": "¡Nuestra mayor venta del año termina este fin de semana! Hasta $5,000 de descuento en modelos seleccionados. ¡No te lo pierdas!"
+  },
+  {
+    "notificationTitle": "Perfección Seminueva: BMW X5 Certificado",
+    "notificationText": "¡Recién llegado! Un BMW X5 seminuevo certificado, meticulosamente inspeccionado. Características premium, precio inmejorable."
+  },
+  {
+    "notificationTitle": "Tu Servicio Vence Pronto: Cambio de Aceite",
+    "notificationText": "¡Es hora de tu cambio de aceite! Agenda tu cita cómodamente en línea o a través de nuestra app."
+  },
+  {
+    "notificationTitle": "Financiamiento Exclusivo: ¡0% APR Disponible!",
+    "notificationText": "Lleva a casa el auto de tus sueños con un increíble 0% APR para compradores calificados. ¡Oferta limitada!"
+  },
+  {
+    "notificationTitle": "¡Prueba Tu Coche Soñado Hoy!",
+    "notificationText": "El [Marca/Modelo] que has estado viendo te espera. ¡Agenda tu prueba de manejo sin compromiso ahora!"
+  },
+  {
+    "notificationTitle": "Alerta de Preço: Honda Civic 2023",
+    "notificationText": "O Honda Civic 2023 que você favoritou acabou de baixar R$1.500! Estoque limitado, aja rápido!"
+  },
+  {
+    "notificationTitle": "Nova Chegada: SUVs Elétricos!",
+    "notificationText": "Experimente o futuro da direção! Nossa mais recente linha de SUVs elétricos acabou de chegar. Agende um test drive hoje."
+  },
+  {
+    "notificationTitle": "Última Chance: Evento de Venda de Verão!",
+    "notificationText": "Nossa maior promoção do ano termina neste fim de semana! Até R$5.000 de desconto em modelos selecionados. Não perca."
+  },
+  {
+    "notificationTitle": "Seminovo Perfeito: BMW X5 Certificado",
+    "notificationText": "Acabou de chegar! Um BMW X5 seminovo certificado, meticulosamente inspecionado. Recursos premium, preço imbatível."
+  },
+  {
+    "notificationTitle": "Seu Serviço Vence Em Breve: Troca de Óleo",
+    "notificationText": "É hora da sua troca de óleo! Agende seu horário convenientemente online ou através do nosso aplicativo."
+  },
+  {
+    "notificationTitle": "Financiamento Exclusivo: 0% Juros Disponível!",
+    "notificationText": "Leve para casa o carro dos seus sonhos com 0% de juros incrível para compradores qualificados. Oferta limitada!"
+  },
+  {
+    "notificationTitle": "Faça o Test Drive do Carro dos Seus Sonhos Hoje!",
+    "notificationText": "O [Marca/Modelo] que você está de olho está esperando. Agende seu test drive sem compromisso agora!"
+  },
+  {
+    "notificationTitle": "Data Running Low? Get 5GB FREE!",
+    "notificationText": "Top up your data bundle now and we'll add 5GB free! Stay connected without interruption."
+  },
+  {
+    "notificationTitle": "TIM: Upgrade to Unlimited 5G!",
+    "notificationText": "Experience blazing-fast 5G speeds and truly unlimited data with TIM. Limited-time offer for existing customers!"
+  },
+  {
+    "notificationTitle": "Claro: Exclusive Entertainment Bundle!",
+    "notificationText": "Get Netflix, Disney+, and HBO Max included with your new Claro plan! Stream all your favorites."
+  },
+  {
+    "notificationTitle": "America Movil: Your Bill is Due Today!",
+    "notificationText": "Your America Movil bill of $75 is due today. Pay instantly in the app to avoid service interruption!"
+  },
+  {
+    "notificationTitle": "New Plan: Get More Data for Less!",
+    "notificationText": "Discover our new plans with more data, unlimited calls, and lower prices. Compare now and switch!"
+  },
+  {
+    "notificationTitle": "Free Data Bonus - Just For You!",
+    "notificationText": "Claim your complimentary 3GB data bonus. Tap to activate and browse more!"
+  },
+  {
+    "notificationTitle": "TIM: Special Offer - Double Your Data!",
+    "notificationText": "For a limited time, get double the data on your next top-up. Don't miss this incredible value!"
+  },
+  {
+    "notificationTitle": "¿Datos Bajos? ¡Obtén 5GB GRATIS!",
+    "notificationText": "¡Recarga tu paquete de datos ahora y te daremos 5GB gratis! Mantente conectado sin interrupciones."
+  },
+  {
+    "notificationTitle": "TIM: ¡Actualiza a 5G Ilimitado!",
+    "notificationText": "Experimenta velocidades 5G ultrarrápidas y datos verdaderamente ilimitados con TIM. ¡Oferta por tiempo limitado para clientes existentes!"
+  },
+  {
+    "notificationTitle": "Claro: ¡Paquete de Entretenimiento Exclusivo!",
+    "notificationText": "¡Obtén Netflix, Disney+ y HBO Max incluidos con tu nuevo plan Claro! Disfruta de todos tus favoritos."
+  },
+  {
+    "notificationTitle": "América Móvil: ¡Tu Factura Vence Hoy!",
+    "notificationText": "Tu factura de América Móvil de $75 vence hoy. ¡Paga al instante en la app para evitar la interrupción del servicio!"
+  },
+  {
+    "notificationTitle": "Nuevo Plan: ¡Más Datos por Menos!",
+    "notificationText": "Descubre nuestros nuevos planes con más datos, llamadas ilimitadas y precios más bajos. ¡Compara ahora y cámbiate!"
+  },
+  {
+    "notificationTitle": "Bono de Datos Gratis - ¡Solo Para Ti!",
+    "notificationText": "¡Reclama tu bono de datos de 3GB gratis. Toca para activar y navegar más!"
+  },
+  {
+    "notificationTitle": "TIM: Oferta Especial - ¡Duplica Tus Datos!",
+    "notificationText": "Por tiempo limitado, duplica los datos en tu próxima recarga. ¡No te pierdas este valor increíble!"
+  },
+  {
+    "notificationTitle": "Dados Acabando? Ganhe 5GB GRÁTIS!",
+    "notificationText": "Recarregue seu pacote de dados agora e adicione 5GB grátis! Mantenha-se conectado sem interrupções."
+  },
+  {
+    "notificationTitle": "TIM: Mude para 5G Ilimitado!",
+    "notificationText": "Experimente velocidades 5G ultra-rápidas e dados verdadeiramente ilimitados com a TIM. Oferta por tempo limitado para clientes atuais!"
+  },
+  {
+    "notificationTitle": "Claro: Pacote de Entretenimento Exclusivo!",
+    "notificationText": "Tenha Netflix, Disney+ e HBO Max incluídos no seu novo plano Claro! Assista a todos os seus favoritos."
+  },
+  {
+    "notificationTitle": "America Movil: Sua Fatura Vence Hoje!",
+    "notificationText": "Sua fatura da America Movil de R$75 vence hoje. Pague instantaneamente no app para evitar interrupção do serviço!"
+  },
+  {
+    "notificationTitle": "Novo Plano: Mais Dados por Menos!",
+    "notificationText": "Descubra nossos novos planos com mais dados, chamadas ilimitadas e preços mais baixos. Compare agora e mude!"
+  },
+  {
+    "notificationTitle": "Bônus de Dados Grátis - Só Para Você!",
+    "notificationText": "Resgate seu bônus de dados de 3GB grátis. Toque para ativar e navegar mais!"
+  },
+  {
+    "notificationTitle": "TIM: Oferta Especial - Duplique Seus Dados!",
+    "notificationText": "Por tempo limitado, duplique os dados na sua próxima recarga. Não perca este valor incrível!"
+  }
+]
